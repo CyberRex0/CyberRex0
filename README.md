@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 # Hi there!
 - My name is **CyberRex**
-- I'm **21 years old**
+- I'm **22 years old**
 - I'm living in **Miyagi, Japan**
 - I'm **Newbie Software Engineer** since April 2025
 
